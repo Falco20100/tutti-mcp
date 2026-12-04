@@ -1,0 +1,15 @@
+# Smithery deployment config.
+# NOTE: as a stdio server that scrapes an undocumented API, this is only
+# suitable for "local" smoke-test deployments. See README fair-use section.
+type: stdio
+command: python
+args: ["tutti_mcp_server.py"]
+
+env:
+  # No API keys required.
+  {}
+
+tools:
+  - "tutti_search"
+  - "tutti_search_cli"
+  - "tutti_categories"
